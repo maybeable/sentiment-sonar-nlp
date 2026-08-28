@@ -1,5 +1,5 @@
 import { initNav } from "./nav.js";
-import { initCardsAnim } from "./score.js";
+import { initScoreAnim } from "./score.js";
 import { initCardsAnim } from "./cards.js";
 
 initNav();

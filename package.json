@@ -1,33 +1,16 @@
 {
   "name": "zero-to-tech-4-1",
-  "version": "1.0.0",
-  "description": "<<<<<<< HEAD\r # zero-to-tech-4-1（模块 4.1 配套代码）",
-  "main": "index.js",
+  "version": "0.1.0",
+  "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/maybeable/libo-project-zero-to-tech.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/maybeable/libo-project-zero-to-tech/issues"
-  },
-  "homepage": "https://github.com/maybeable/libo-project-zero-to-tech#readme",
-  "devDependencies": {
-    "@vitejs/plugin-react": "^6.1.1",
-    "vite": "^8.2.2"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
-    "animejs": "^4.5.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "animejs": "^4.4.1",
+    "next": "^15.0.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
   }
 }

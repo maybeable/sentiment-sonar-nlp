@@ -1,0 +1,7 @@
+### 测试 /api/analyze
+POST http://localhost:8000/api/analyze
+Content-Type: application/json
+
+{
+  "text": "今天的风很轻，适合把想法写下来"
+}

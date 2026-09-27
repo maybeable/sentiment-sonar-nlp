@@ -17,6 +17,7 @@ export default function InputCard({ onResult }) {
       const response = await fetch(`${API}/api/analyze`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        credentials: "include", // 让浏览器带上 cookie
         body: JSON.stringify({ text }),
       });
 
